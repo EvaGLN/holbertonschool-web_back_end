@@ -7,6 +7,7 @@ BEGIN
     SELECT id INTO found_id FROM projects WHERE name = project_name LIMIT 1;
     IF found_id IS NULL THEN
         INSERT INTO projects (name) VALUES (project_name);
+        SET found_id = LAST_INSERT_ID();
     END IF;
     INSERT INTO corrections (user_id, project_id, score) VALUES (user_id, found_id, score);
 END //
