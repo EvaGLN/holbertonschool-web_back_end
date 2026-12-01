@@ -43,6 +43,7 @@ class Server:
         return data[start:end]
 
     def get_hyper(self, page: int = 1, page_size: int = 10) -> Dict:
+        """Return page of data and navigation metadata"""
         data = self.get_page(page, page_size)
         total_pages = math.ceil(len(self.dataset()) / page_size)
         if page < total_pages:
@@ -50,14 +51,14 @@ class Server:
         else:
             next_page = None
         if page > 1:
-            previous_page = page - 1
+            prev_page = page - 1
         else:
-            previous_page = None
+            prev_page = None
         return {
             "page_size": len(data),
             "page": page,
             "data": data,
             "next_page": next_page,
-            "previous_page": previous_page,
+            "prev_page": prev_page,
             "total_pages": total_pages,
         }
