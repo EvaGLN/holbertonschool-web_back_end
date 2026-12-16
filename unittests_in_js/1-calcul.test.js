@@ -10,12 +10,12 @@ describe('calculateNumber', () => {
       assert.strictEqual(calculateNumber('SUM', 1.4, 4.5), 6);
     });
   });
-  describe('SUBSTRACT', () => {
-    it('substracts two integers', () => {
-      assert.strictEqual(calculateNumber('SUBSTRACT', 5, 3), 2);
+  describe('SUBTRACT', () => {
+    it('subtracts two integers', () => {
+      assert.strictEqual(calculateNumber('SUBTRACT', 5, 3), 2);
     });
-    it('rounds both numbers before substracting', () => {
-      assert.strictEqual(calculateNumber('SUBSTRACT', 1.4, 4.5), -4);
+    it('rounds both numbers before subtracting', () => {
+      assert.strictEqual(calculateNumber('SUBTRACT', 1.4, 4.5), -4);
     });
   });
   describe('DIVIDE', () => {

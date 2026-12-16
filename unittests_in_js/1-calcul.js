@@ -5,7 +5,7 @@ function calculateNumber(type, a, b) {
   if (type === 'SUM') {
     return x + y;
   }
-  if (type === 'SUBSTRACT') {
+  if (type === 'SUBTRACT') {
     return x - y;
   }
   if (type === 'DIVIDE') {
